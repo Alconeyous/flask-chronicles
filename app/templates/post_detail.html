@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<article class="post-card">
+
+    <h2>{{ post.title }}</h2>
+
+    <p class="text-muted">
+        Written on {{ post.date_created.strftime('%d %B %Y') }}
+    </p>
+
+    <div class="post-content">
+        <p>{{ post.content }}</p>
+    </div>
+
+</article>
+
+{% endblock %}

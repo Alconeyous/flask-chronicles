@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h3>Edit Post</h3>
+
+<form method="POST">
+  <input class="form-control mb-3" name="title" value="{{ post.title }}">
+  <textarea class="form-control mb-3" name="content">{{ post.content }}</textarea>
+  <button class="btn btn-dark">Update</button>
+</form>
+
+{% endblock %}

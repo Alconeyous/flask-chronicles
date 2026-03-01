@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The Flask Chronicles</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <!-- Elegant readable serif -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Libre+Baskerville&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="site-header">
+
+    <div class="container">
+
+        <h1 class="site-title">
+            <a href="{{ url_for('main.home') }}">
+                The Flask Chronicles
+            </a>
+        </h1>
+
+        <nav class="nav-links">
+            <a href="{{ url_for('main.home') }}">Home</a>
+            <a href="{{ url_for('main.about') }}">About</a>
+            <a href="{{ url_for('main.create_post') }}">Create</a>
+        </nav>
+
+    </div>
+
+</header>
+
+<main class="container">
+    {% block content %}{% endblock %}
+</main>
+
+</body>
+</html>

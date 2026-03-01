@@ -1,0 +1,202 @@
+/* ===============================
+   GLOBAL — Vintage Paper Theme
+================================ */
+
+body {
+    background-color: #e8e1d6;   /* aged paper */
+    font-family: 'Libre Baskerville', serif;
+    color: #2f241d;
+    margin: 0;
+    padding: 0;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* ===============================
+   CONTAINER
+================================ */
+
+.container {
+    width: 75%;
+    margin: auto;
+    padding-top: 30px;
+}
+
+
+/* ===============================
+   SITE TITLE (TOP TITLE)
+================================ */
+
+.site-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+/* FORCE TITLE TO ALWAYS BE BROWN */
+.site-title:link,
+.site-title:visited,
+.site-title:active {
+    color: #6b3e2e;
+}
+
+.site-title:hover {
+    color: #4b2e1f;
+}
+
+
+/* ===============================
+   NAVIGATION LINKS
+================================ */
+
+.nav-links {
+    margin-top: 10px;
+}
+
+.nav-links a {
+    font-family: 'Libre Baskerville', serif;
+    color: #6b3e2e;      /* brown navigation */
+    text-decoration: none;
+    margin-right: 25px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #3d2519;
+    text-decoration: underline;
+}
+
+
+/* ===============================
+   DIVIDER LINE
+================================ */
+
+hr {
+    border: none;
+    border-top: 1px solid #bfa77a;
+    margin: 20px 0 40px 0;
+}
+
+
+/* ===============================
+   PAGE TITLES
+================================ */
+
+.page-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 600;
+    text-align: center;
+    color: #4b2e1f;
+    margin-bottom: 25px;
+}
+
+
+/* ===============================
+   POSTS LIST
+================================ */
+
+.post-card {
+    background: #efe7da;
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border: 1px solid #cbb79c;
+}
+
+.post-title {
+    font-size: 22px;
+    margin-bottom: 8px;
+    color: #4b2e1f;
+}
+
+.post-title a {
+    text-decoration: none;
+    color: #4b2e1f;
+}
+
+.post-title a:hover {
+    text-decoration: underline;
+}
+
+.post-preview {
+    color: #5c4a3d;
+}
+
+
+/* ===============================
+   FORM CARD (CREATE PAGE)
+================================ */
+
+.form-card {
+    width: 60%;
+    margin: auto;
+    background: #efe7da;
+    padding: 35px;
+    border-radius: 8px;
+    border: 1px solid #cbb79c;
+}
+
+
+/* ===============================
+   FORM ELEMENTS
+================================ */
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 8px;
+    color: #4b2e1f;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 25px;
+    border-radius: 4px;
+    border: 1px solid #bfa77a;
+    background: #f6f1e8;
+    font-family: 'Libre Baskerville', serif;
+    font-size: 16px;
+}
+
+
+/* ===============================
+   BUTTON
+================================ */
+
+button {
+    background-color: #5a3b2e;
+    color: #fff;
+    border: none;
+    padding: 12px 26px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: 'Libre Baskerville', serif;
+}
+
+button:hover {
+    background-color: #3f281f;
+}
+
+
+/* ===============================
+   ABOUT PAGE TEXT BOX
+================================ */
+
+.about-box {
+    width: 60%;
+    margin: auto;
+    background: #efe7da;
+    padding: 35px;
+    border-radius: 8px;
+    border: 1px solid #cbb79c;
+    font-size: 18px;
+    line-height: 1.9;
+}
